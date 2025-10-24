@@ -1,4 +1,4 @@
-# Session 3: Building a Simple ETL Pipeline (50 mins)
+# Building a Simple ETL Pipeline (50 mins)
 # Extract -> Transform -> Load: The Complete Data Engineering Workflow
 
 import pandas as pd
