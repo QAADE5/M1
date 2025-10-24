@@ -1,4 +1,4 @@
-# Session 2: Python for Data Processing - TechMart Data Cleaning
+# Python for Data Processing - TechMart Data Cleaning
 # Jupyter Notebook Format
 
 # Cell 1: [Markdown]
