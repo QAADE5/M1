@@ -1,4 +1,4 @@
-# Session 3: Simple ETL Pipeline - Beginner Friendly
+# Simple ETL Pipeline - Beginner Friendly
 # A gentle introduction to Extract, Transform, Load
 
 import pandas as pd
@@ -145,7 +145,7 @@ all_passed = all([check[1] for check in checks])
 print(f"\n🎯 Overall Result: {'SUCCESS!' if all_passed else 'Some issues found'}")
 
 # =============================================================================
-# HANDS-ON EXERCISES FOR PAIRS (Choose 1)
+# HANDS-ON EXERCISES (Choose 1)
 # =============================================================================
 
 print("\n🚀 YOUR TURN - Choose one exercise to try:")
