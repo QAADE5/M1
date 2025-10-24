@@ -1,4 +1,4 @@
-# Session 3: Simple ETL Pipeline - Jupyter Notebook Format
+# Simple ETL Pipeline - Jupyter Notebook Format
 
 # Cell 1: [Markdown]
 """
