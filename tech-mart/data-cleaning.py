@@ -1,4 +1,4 @@
-# Session 2: Python for Data Processing - TechMart Data Cleaning
+# Python for Data Processing - TechMart Data Cleaning
 # 70 minutes total: 15 min overview + 40 min hands-on + 15 min database connection
 
 import pandas as pd
